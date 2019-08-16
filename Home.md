@@ -1,2 +1,1 @@
- Data Structures & Algorithms 
-Here you can find all the practiced problems
+Here you can find the Data Structures & Algorithms practice problems
